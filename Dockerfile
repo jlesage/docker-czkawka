@@ -31,7 +31,7 @@ RUN xx-verify \
     /tmp/czkawka-install/czkawka_gui
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.20-v4.15.2
+FROM jlesage/baseimage-gui:alpine-3.20-v4.15.3
 
 # Define working directory.
 WORKDIR /tmp
